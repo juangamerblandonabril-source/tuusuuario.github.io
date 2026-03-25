@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para mi Laly 💖</title>
+
+<style>
+body {
+  margin: 0;
+  background: linear-gradient(#000000, #1a001a);
+  color: white;
+  text-align: center;
+  font-family: Arial;
+  overflow: hidden;
+}
+
+h1 {
+  margin-top: 50px;
+  font-size: 40px;
+  animation: aparecer 3s ease-in-out;
+}
+
+p {
+  font-size: 20px;
+  animation: aparecer 5s ease-in-out;
+}
+
+@keyframes aparecer {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+.corazon {
+  position: absolute;
+  color: red;
+  animation: caer 5s linear infinite;
+}
+
+@keyframes caer {
+  0% {top: -10px;}
+  100% {top: 100%;}
+}
+
+.gato {
+  position: absolute;
+  width: 100px;
+  animation: mover 10s linear infinite;
+}
+
+@keyframes mover {
+  0% {left: -100px;}
+  100% {left: 100%;}
+}
+</style>
+</head>
+
+<body>
+
+<h1>🐱 Mi Laly te amo mucho 💖</h1>
+
+<p>Eres lo mejor que me ha pasado… nunca lo olvides 💕</p>
+
+<!-- Gatito animado -->
+<img class="gato" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" style="top: 200px;">
+
+<!-- Otro gatito -->
+<img class="gato" src="https://media.giphy.com/media/mlvseq9yvZhba/giphy.gif" style="top: 350px; animation-duration: 7s;">
+
+<!-- Corazones -->
+<div class="corazon" style="left:10%;">❤️</div>
+<div class="corazon" style="left:30%; animation-duration:6s;">💖</div>
+<div class="corazon" style="left:50%; animation-duration:4s;">💕</div>
+<div class="corazon" style="left:70%; animation-duration:7s;">❤️</div>
+<div class="corazon" style="left:90%; animation-duration:5s;">💖</div>
+
+</body>
+</html>
